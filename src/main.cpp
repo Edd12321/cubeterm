@@ -35,7 +35,7 @@ inline Cube::TurnType undo_move(Cube::TurnType turn) {
 	return static_cast<Cube::TurnType::Enum>(turn.value+1);
 }
 
-std::string flatten(moves const& vec, std::string step_name = "", bool count = true) {
+std::string flatten(moves const& vec, std::string const& step_name = "", bool count = true) {
 	if (count)
 		last_etm += vec.size();
 	std::string res;
@@ -50,18 +50,20 @@ std::string flatten(moves const& vec, std::string step_name = "", bool count = t
 	return ret;
 }
 
-std::string flatten(std::string str, std::string step_name = "", bool count = false) {
+std::string flatten(std::string const& str, std::string const& step_name = "", bool count = false) {
 	std::stringstream ss{str};
+	std::string r;
 	moves vec;
-	while (ss >> str)
-		vec.push_back(str);
+	while (ss >> r)
+		vec.push_back(r);
 	return flatten(vec, step_name, count);
 }
 
-int wc(std::string str) {
+int wc(std::string const& str) {
 	std::stringstream ss{str};
+	std::string r;
 	int count = 0;
-	while (ss >> str)
+	while (ss >> r)
 		++count;
 	return count;
 }
