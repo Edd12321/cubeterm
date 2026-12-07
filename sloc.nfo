@@ -1,10 +1,11 @@
 Have a non-directory at the top, so creating directory top_dir
 Adding /home/edward/Work/cubeterm/./LICENSE to top_dir
 Adding /home/edward/Work/cubeterm/./Makefile to top_dir
-Adding /home/edward/Work/cubeterm/./README to top_dir
+Adding /home/edward/Work/cubeterm/./README.md to top_dir
 Creating filelist for algs
 Creating filelist for bin
 Creating filelist for img
+Adding /home/edward/Work/cubeterm/./multiscram.zrc to top_dir
 Adding /home/edward/Work/cubeterm/./sloc.nfo to top_dir
 Creating filelist for webui
 Have a non-directory at the top, so creating directory src_top_dir
@@ -14,21 +15,16 @@ Adding /home/edward/Work/cubeterm/./src/config.hpp to src_top_dir
 Adding /home/edward/Work/cubeterm/./src/cube.cpp to src_top_dir
 Adding /home/edward/Work/cubeterm/./src/main.cpp to src_top_dir
 Categorizing files.
-WARNING! File /home/edward/Work/cubeterm/algs/scraper.zrc has unknown start: #!/usr/lib/zrc/bin/zrc
+WARNING! File /home/edward/Work/cubeterm/algs/scraper.zrc has unknown start: #!/usr/bin/zrc
 Finding a working MD5 command....
 Found a working MD5 command.
+WARNING! File /home/edward/Work/cubeterm/./multiscram.zrc has unknown start: #!/usr/lib/zrc/bin/zrc
 Computing results.
-/home/edward/.slocdata/algs
-/home/edward/.slocdata/bin
-/home/edward/.slocdata/img
-/home/edward/.slocdata/src_top_dir
-/home/edward/.slocdata/top_dir
-/home/edward/.slocdata/webui
 
 
 SLOC	Directory	SLOC-by-Language (Sorted)
-782     src_top_dir     cpp=782
-112     webui           php=112
+1205    src_top_dir     cpp=1205
+154     webui           php=154
 0       algs            (none)
 0       bin             (none)
 0       img             (none)
@@ -36,19 +32,19 @@ SLOC	Directory	SLOC-by-Language (Sorted)
 
 
 Totals grouped by language (dominant language first):
-cpp:            782 (87.47%)
-php:            112 (12.53%)
+cpp:           1205 (88.67%)
+php:            154 (11.33%)
 
 
 
 
-Total Physical Source Lines of Code (SLOC)                = 894
-Development Effort Estimate, Person-Years (Person-Months) = 0.18 (2.13)
+Total Physical Source Lines of Code (SLOC)                = 1,359
+Development Effort Estimate, Person-Years (Person-Months) = 0.28 (3.31)
  (Basic COCOMO model, Person-Months = 2.4 * (KSLOC**1.05))
-Schedule Estimate, Years (Months)                         = 0.28 (3.33)
+Schedule Estimate, Years (Months)                         = 0.33 (3.94)
  (Basic COCOMO model, Months = 2.5 * (person-months**0.38))
-Estimated Average Number of Developers (Effort/Schedule)  = 0.64
-Total Estimated Cost to Develop                           = $ 24,019
+Estimated Average Number of Developers (Effort/Schedule)  = 0.84
+Total Estimated Cost to Develop                           = $ 37,284
  (average salary = $56,286/year, overhead = 2.40).
 SLOCCount, Copyright (C) 2001-2004 David A. Wheeler
 SLOCCount is Open Source Software/Free Software, licensed under the GNU GPL.
